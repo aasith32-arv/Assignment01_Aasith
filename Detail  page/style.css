@@ -1,0 +1,120 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #eef2f5;
+  margin: 0;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ddd;
+  padding: 10px 20px;
+  
+}
+
+.logo {
+  background:#f4c542;
+  padding: 6px 12px;
+  font-weight: bold;
+}
+
+.navbar nav a,
+.auth a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #555;
+  
+}
+
+/* Container */
+.container {
+  width: 80%;
+  margin: 20px auto;
+}
+
+/* Show Card */
+.show-card {
+  display: flex;
+  background: white;
+  padding: 20px;
+  border-radius: 9px;
+  position: relative;
+  
+}
+
+.poster {
+  width: 150px;
+  border-radius: 10px;
+}
+
+.show-info {
+  margin-left: 20px;
+}
+
+.show-info h1 {
+  margin: 0;
+}
+
+.time {
+  color: #020202;
+  margin: 5px 0;
+}
+
+.description {
+  font-size: 14px;
+  color: #444;
+}
+
+.subscribe-btn {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: #2d7df6;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  
+}
+
+/* Rating */
+.rating {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  color: #c0392b;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Next episode */
+.next-episode {
+  background: #d9edf7;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 7px;
+  color: #31708f;
+}
+
+/* Episodes */
+.episodes {
+  margin-top: 20px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  
+}
+
+.episode {
+  border-left: 3px solid #ccc;
+  padding-left: 10px;
+  margin-bottom: 15px;
+}
+
+.episode h4 {
+  margin: 0;
+}
+.home{
+    margin-right: 820px;
+}
